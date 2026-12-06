@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# local run artifacts (never publish client photos or per-shoot logs)
+diag_*.png
+repr_*.png
+check_*.png
+*_overlay.png
+*.txt
+*.log
