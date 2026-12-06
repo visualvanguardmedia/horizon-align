@@ -1,0 +1,3 @@
+# Standalone CLI only (the in-Resolve Magic Script mode needs no dependencies).
+numpy>=1.26
+opencv-python>=4.8

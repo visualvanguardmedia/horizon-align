@@ -11,4 +11,5 @@ repr_*.png
 check_*.png
 *_overlay.png
 *.txt
+!requirements.txt
 *.log
